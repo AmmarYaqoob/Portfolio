@@ -35,7 +35,7 @@ export const PORTFOLIO_DATA: any =
         },
         solution: {
           title: 'Solution',
-          image: '../../../assets/images/job-automation-2.png',
+          image: '../../../assets/images/job-automation-2.webp',
           description: [
             'I built an automation pipeline that scrapes listings, compares each role against a CV using ATS-style scoring, and exports ranked results to Excel. A web configuration panel lets users manage keywords, locations, and filters without touching code.'
           ]
@@ -93,7 +93,7 @@ export const PORTFOLIO_DATA: any =
       data: {
         title: 'Propertease',
         description: 'Designed to simplify the rental process for landlords, tenants, and service providers.',
-        image: '../../../assets/images/property-2.jpg',
+        image: '../../../assets/images/property-2.webp',
         links: {
           live: '',
           github: ''
@@ -115,14 +115,14 @@ export const PORTFOLIO_DATA: any =
         },
         client_and_challenge: {
           title: 'Client & Challenge',
-          image: '../../../assets/images/property-2.jpg',
+          image: '../../../assets/images/property-2.webp',
           description: [
             'Managing rental properties often involves several disconnected processes. Landlords advertise properties on one platform, communicate through another, prepare agreements manually, and keep track of rent payments separately. Tenants face similar challenges when searching for properties, contacting landlords, and managing rental documents. Finding reliable professionals for maintenance work is another common issue. This project addresses these problems by providing a single application that supports the complete rental lifecycle.'
           ]
         },
         solution: {
           title: 'Solution',
-          image: '../../../assets/images/property-1.PNG',
+          image: '../../../assets/images/property-1.webp',
           description: [
             'After gathering requirements and defining the expected platform behavior, I designed and implemented modules for listings, agreements, payments, and maintenance workflows. The solution replaced disconnected manual processes with a unified rental lifecycle platform.'
           ]
@@ -224,7 +224,7 @@ export const PORTFOLIO_DATA: any =
         },
         solution: {
           title: 'Solution',
-          image: '../../../assets/images/job-automation-2.png',
+          image: '../../../assets/images/job-automation-2.webp',
           description: [
             'I built a Python backend with document loaders for TXT, PDF, and DOCX, text splitting for large files, and embedding generation stored in a vector database. MongoDB stores document metadata, processing status, chunk counts, and ownership so users can upload, re-index, and delete files independently.',
             'At question time, the system retrieves the most relevant chunks, injects them into the prompt, and returns an answer constrained to that context. If retrieval confidence is low, the assistant responds that the answer is not available in the uploaded files.'
@@ -287,7 +287,7 @@ export const PORTFOLIO_DATA: any =
       data: {
         title: 'Python ETL & Analytics Pipeline',
         description: 'Automated Python data pipeline that ingests CSV, JSON, and API feeds, validates and transforms records, and loads curated datasets into MongoDB for reporting.',
-        image: '../../../assets/images/tcp-ip.png',
+        image: '../../../assets/images/tcp-ip.webp',
         links: {
           live: '',
           github: ''
@@ -311,7 +311,7 @@ export const PORTFOLIO_DATA: any =
         },
         client_and_challenge: {
           title: 'Problem & Challenge',
-          image: '../../../assets/images/crs.png',
+          image: '../../../assets/images/crs.webp',
           description: [
             'Many small teams receive data from multiple sources in inconsistent formats. Manual spreadsheet cleanup is slow, error-prone, and difficult to repeat daily.',
             'The challenge was to build a reliable Python pipeline that normalizes incoming records, catches bad data early, stores history in MongoDB, and produces analytics-ready collections without manual intervention.'
@@ -319,7 +319,7 @@ export const PORTFOLIO_DATA: any =
         },
         solution: {
           title: 'Solution',
-          image: '../../../assets/images/shipping-1.jpg',
+          image: '../../../assets/images/shipping-1.webp',
           description: [
             'I implemented modular extract, transform, and load stages in Python. Extractors pull from files and APIs, transformers apply schema validation, deduplication, and business rules with Pandas, and loaders upsert records into MongoDB collections designed for reporting.',
             'APScheduler runs recurring imports, while FastAPI exposes health checks, manual run triggers, and summary endpoints for the latest processed batches.'
@@ -382,7 +382,7 @@ export const PORTFOLIO_DATA: any =
       data: {
         title: 'CRS',
         description: 'A regulatory reporting platform to support OECD (CRS) obligations for financial institutions',
-        image: '../../../assets/images/crs.png',
+        image: '../../../assets/images/crs.webp',
         links:
         {
           live: 'https://solutions-alpha-01.regtify.net/',
@@ -496,7 +496,7 @@ export const PORTFOLIO_DATA: any =
       data: {
         title: 'Shipment processing',
         description: 'To eliminate the need for users to visit multiple courier websites to compare shipping options.',
-        image: '../../../assets/images/shipping-1.jpg',
+        image: '../../../assets/images/shipping-1.webp',
         links:
         {
           live: 'https://app.smoothparcel.com/',
@@ -527,7 +527,7 @@ export const PORTFOLIO_DATA: any =
         },
         solution: {
           title: 'Solution',
-          image: '../../../assets/images/shipping-1.jpg',
+          image: '../../../assets/images/shipping-1.webp',
           description: [
             'The platform integrates multiple courier APIs and automatically retrieves shipping rates, delivery estimates, and service availability. Users can compare providers side-by-side and select the most suitable shipping option based on cost and delivery speed.'
           ]
@@ -601,7 +601,7 @@ export const PORTFOLIO_DATA: any =
       data: {
         title: 'Bird Search Platform',
         description: 'Designed for bird enthusiasts, and researchers to find bird species using advanced filtering options.',
-        image: '../../../assets/images/whatbird.jpg',
+        image: '../../../assets/images/whatbird.webp',
         links:
         {
           live: 'https://whatbird.com/',
@@ -705,7 +705,7 @@ export const PORTFOLIO_DATA: any =
     //   data: {
     //     title: 'Cloud Instance Management Platform',
     //     description: 'United States',
-    //     image: '../../../assets/images/instancegeneration.jpg',
+    //     image: '../../../assets/images/instancegeneration.webp',
     //     hero: {
     //       title: 'Cloud Instance Management Platform',
     //       country: 'United States',
@@ -805,7 +805,7 @@ export const PORTFOLIO_DATA: any =
     //   data: {
     //     title: 'Pillar One',
     //     description: 'United States',
-    //     image: '../../../assets/images/property-2.jpg',
+    //     image: '../../../assets/images/property-2.webp',
     //     links: {
     //       live: '',
     //       github: ''
@@ -908,7 +908,7 @@ export const PORTFOLIO_DATA: any =
       data: {
         title: 'Pillar Two',
         description: 'Designed to support OECD Pillar Two reporting and calculation requirements.',
-        image: '../../../assets/images/property-2.jpg',
+        image: '../../../assets/images/property-2.webp',
         links: {
           live: '',
           github: ''
@@ -1016,7 +1016,7 @@ export const PORTFOLIO_DATA: any =
     //   data: {
     //     title: 'CMRS',
     //     description: 'Cyprus',
-    //     image: '../../../assets/images/crs.png',
+    //     image: '../../../assets/images/crs.webp',
     //     links:
     //     {
     //       live: '',
@@ -1125,7 +1125,7 @@ export const PORTFOLIO_DATA: any =
       data: {
         title: 'TCP/IP Fingerprinting for VPN & Proxy Detection',
         description: 'Final Year Project',
-        image: '../../../assets/images/tcp-ip.png',
+        image: '../../../assets/images/tcp-ip.webp',
         links: {
           live: '',
           github: ''
@@ -1230,7 +1230,7 @@ export const PORTFOLIO_DATA: any =
       data: {
         title: 'Rockway',
         description: 'Australia',
-        image: '../../../assets/images/rockway.png',
+        image: '../../../assets/images/rockway.webp',
         links: {
           live: '',
           github: ''
@@ -1438,7 +1438,7 @@ export const PORTFOLIO_DATA: any =
       data: {
         title: 'Rate Limiter API Gateway',
         description: 'Serverless API gateway with token-bucket rate limiting, DynamoDB tracking, and AWS Lambda handlers.',
-        image: '../../../assets/images/tcp-ip.png',
+        image: '../../../assets/images/tcp-ip.webp',
         links:
         {
           live: '',
@@ -1460,7 +1460,7 @@ export const PORTFOLIO_DATA: any =
         },
         client_and_challenge: {
           title: 'Client & Challenge',
-          image: '../../../assets/images/tcp-ip.png',
+          image: '../../../assets/images/tcp-ip.webp',
           description: [
             'Public APIs need protection against abuse and accidental overload. Hard limits must be enforced consistently at the edge without adding latency or maintaining dedicated server infrastructure.'
           ]
@@ -1544,14 +1544,14 @@ export const PORTFOLIO_DATA: any =
 //       title: 'Client & Challenge',
 //       content:
 //         'Managing rental properties often involves several disconnected processes. Landlords advertise properties on one platform, communicate through another, prepare agreements manually, and keep track of rent payments separately. Tenants face similar challenges when searching for properties, contacting landlords, and managing rental documents.',
-//       image: 'assets/images/property-2.jpg'
+//       image: 'assets/images/property-2.webp'
 //     },
 
 //     solution: {
 //       title: 'Solution',
 //       content:
 //         'After gathering the requirements and understanding the expected platform features and behavior, the team provided the client with recommended changes. Following workshops, the platform was modernized and new modules were built while ensuring a smooth migration process.',
-//       image: 'assets/images/property-1.PNG'
+//       image: 'assets/images/property-1.webp'
 //     },
 
 //     features: [

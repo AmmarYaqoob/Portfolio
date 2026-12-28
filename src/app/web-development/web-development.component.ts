@@ -95,7 +95,7 @@ export class WebDevelopmentComponent {
                                     fill="#1780FF"></path>
                             </svg>`),
         description: `Backend developers construct and sustain the components that collectively empower the user-facing side of a website or app to be functional. The backend includes the server hosting the app, a database for storing data, the entire business logic, and more. The duty of a Back-end Developer is to manage the concealed aspects of your application, contributing to the app's speed and scalability.`, 
-        image: './assets/images/theme/backed.png',
+        image: './assets/images/theme/backed.webp',
         status: ''
       },
       {
@@ -113,7 +113,7 @@ export class WebDevelopmentComponent {
                                     fill="#1780FF"></path>
                             </svg>`),
         description: `A DevOps engineer possesses extensive knowledge of the  nfrastructure that sustains software code in dedicated, multi-tenant, or hybrid cloud environments. Their role involves implementing processes, methodologies, and tools to facilitate a balanced approach throughout the software development life cycle, spanning from deployment to maintenance and updates.`,
-        image: './assets/images/theme/devop.png',
+        image: './assets/images/theme/devop.webp',
         status: ''
       },
       {

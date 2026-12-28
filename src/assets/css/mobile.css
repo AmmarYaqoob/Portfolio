@@ -16,6 +16,16 @@ main,
   overflow-x: clip;
 }
 
+/* Tech logos: same height, natural proportions, aligned (overrides old per-card offsets) */
+.new .technologies-big-row a:nth-child(n) img {
+  width: auto;
+  height: 32px;
+  max-width: 80px;
+  max-height: none;
+  margin-top: 0;
+  object-fit: contain;
+}
+
 .home-hero,
 .portfolio.new,
 .contact.new,
@@ -143,7 +153,8 @@ main,
     background-position: 0 44px;
   }
 
-  .home-hero h3 {
+  .home-hero h3,
+  .home-hero .h3 {
     font-size: 1.125rem;
     line-height: 1.45;
   }

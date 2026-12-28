@@ -32,7 +32,15 @@
             "tsConfig": "tsconfig.app.json",
             "assets": [
               "src/favicon.ico",
-              "src/assets"
+              "src/robots.txt",
+              "src/sitemap.xml",
+              "src/og-card.png",
+              {
+                "glob": "**/*",
+                "input": "src/assets",
+                "output": "assets",
+                "ignore": ["**/*.zip", "**/*.psd"]
+              }
             ],
             "styles": [
               "src/styles.css",
